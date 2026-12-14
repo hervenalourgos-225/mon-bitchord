@@ -1,0 +1,26 @@
+name: Compiler BitChord modifie
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: kushagrasinghx/BitChord
+          ref: 84e796cd9145d7e4f3ded092b40fcdda0d31b5b2
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Appliquer la modification
+        run: |
+          echo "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" | base64 -d | gunzip > mod.patch
+          git apply mod.patch
+      - name: Tester
+        run: chmod +x gradlew && ./gradlew testDevDebugUnitTest
+      - name: Compiler
+        run: ./gradlew :app:assembleDevDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bitchord-apk
+          path: app/build/outputs/apk/**/*.apk
